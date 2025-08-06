@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "978758818338",
+    "project_id": "eeesential-mart",
+    "storage_bucket": "eeesential-mart.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978758818338:android:50eaa72df9c01e9f97087b",
+        "android_client_info": {
+          "package_name": "com.manikandan.pkmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9jNtHV6X3EB_jmKCdkdpuQFmrjvWi1FU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
