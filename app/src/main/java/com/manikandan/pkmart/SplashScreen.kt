@@ -21,6 +21,8 @@ import kotlinx.coroutines.delay
 
 @Composable
 fun SplashScreen() {
+
+
     Box(
         modifier = Modifier
             .fillMaxSize()
@@ -29,4 +31,6 @@ fun SplashScreen() {
     ) {
         Text("PkMart", style = MaterialTheme.typography.headlineLarge)
     }
+
+
 }

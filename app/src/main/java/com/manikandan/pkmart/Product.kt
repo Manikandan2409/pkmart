@@ -7,5 +7,6 @@ data class Product(
     val price: Int = 0,
     val quantity: Int = 0,
     val category: String = "",
+    val imageBase64: String? = null,
     val isShow: Boolean = true
 )

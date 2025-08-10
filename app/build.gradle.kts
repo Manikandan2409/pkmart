@@ -170,7 +170,10 @@ dependencies {
     implementation("androidx.navigation:navigation-compose:2.7.7")
 
     implementation(platform("com.google.firebase:firebase-bom:33.1.0"))
-
+//    implementation ("com.google.firebase:firebase-firestore")
+    implementation("com.google.firebase:firebase-auth:23.0.0")
+    implementation("com.google.firebase:firebase-firestore:25.0.0")
+    implementation("com.google.android.gms:play-services-auth:21.0.0")
 // Firebase Firestore
     implementation("com.google.firebase:firebase-firestore-ktx")
 
@@ -179,5 +182,25 @@ dependencies {
 
 // Firebase Common (optional helper utilities)
     implementation("com.google.firebase:firebase-common-ktx")
+
+
+    // coil
+    implementation("io.coil-kt:coil-compose:2.5.0")
+
+// lottie
+        implementation("com.airbnb.android:lottie-compose:6.3.0") // or latest
+
+
+    // test
+    testImplementation("junit:junit:4.13.2")
+
+// Android Instrumented Tests
+    androidTestImplementation("androidx.test.ext:junit:1.2.1") // Or the version from your libs.versions.toml (androidx-junit)
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.6.1")
+
+// Optional: If you are using Compose and want to test Compose UI
+    androidTestImplementation(platform("androidx.compose:compose-bom:2024.05.00"))
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+
 
 }

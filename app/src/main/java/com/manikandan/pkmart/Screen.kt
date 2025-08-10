@@ -11,6 +11,16 @@ sealed class Screen(val route: String) {
     object Home : Screen("home")
     object Product : Screen("product")
     object About : Screen("about")
+    object  Cart : Screen("cart")
+
+    object  Checkout : Screen("checkout")
+
+    object  Login : Screen("login")
+
+    object  Register : Screen("register")
+
+    object  MyOrders : Screen("my_orders")
+
 }
 
 
